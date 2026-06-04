@@ -1,0 +1,6 @@
+../Core/Src/qtr.c:12:6:QTR_Init	16	static
+../Core/Src/qtr.c:24:10:QTR_HamOku	16	static
+../Core/Src/qtr.c:29:6:QTR_Kalibrasyon	16	static
+../Core/Src/qtr.c:55:10:QTR_KalibreOku	24	static
+../Core/Src/qtr.c:73:10:QTR_PozisyonOku	24	static
+../Core/Src/qtr.c:102:9:QTR_CizgiKayip	4	static

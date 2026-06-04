@@ -1,0 +1,3 @@
+../Core/Src/line_follower.c:13:6:LF_BangBang_Adim	16	static
+../Core/Src/line_follower.c:61:6:LF_PID_Reset	4	static
+../Core/Src/line_follower.c:66:6:LF_PID_Adim	48	static

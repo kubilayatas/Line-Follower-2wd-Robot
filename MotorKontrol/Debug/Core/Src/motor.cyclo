@@ -1,0 +1,9 @@
+../Core/Src/motor.c:6:17:hiz_sinirla	1
+../Core/Src/motor.c:10:6:Motor_Init	1
+../Core/Src/motor.c:16:13:SolHiz	1
+../Core/Src/motor.c:20:13:SagHiz	1
+../Core/Src/motor.c:24:6:Motor_Ileri	1
+../Core/Src/motor.c:35:6:Motor_Geri	1
+../Core/Src/motor.c:46:6:Motor_Sag	1
+../Core/Src/motor.c:57:6:Motor_Sol	1
+../Core/Src/motor.c:68:6:Motor_Dur	1

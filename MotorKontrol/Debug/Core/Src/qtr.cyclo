@@ -1,0 +1,6 @@
+../Core/Src/qtr.c:12:6:QTR_Init	2
+../Core/Src/qtr.c:24:10:QTR_HamOku	2
+../Core/Src/qtr.c:29:6:QTR_Kalibrasyon	6
+../Core/Src/qtr.c:55:10:QTR_KalibreOku	5
+../Core/Src/qtr.c:73:10:QTR_PozisyonOku	6
+../Core/Src/qtr.c:102:9:QTR_CizgiKayip	1
